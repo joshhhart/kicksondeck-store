@@ -352,19 +352,19 @@ function head(opts) {
 ${extraMeta}<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 ${SELF_FONTS ? "" : `<link rel="preconnect" href="https://fonts.googleapis.com">\n<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n`}<link rel="preconnect" href="https://cdn.shopify.com" crossorigin>
 ${preloadImg ? `<link rel="preload" as="image" href="${preloadImg}" fetchpriority="high">\n` : ""}${fontTags()}
-<link rel="stylesheet" href="/assets/styles.min.css?v=banner3">
-${extraCss}${analyticsTags()}
+<link rel="stylesheet" href="/assets/styles.min.css?v=banner3${opts.canonical?.includes("/blog/") ? "-journal" : ""}">
+${extraCss}${analyticsTags(opts)}
 <script>window.KOD_CONFIG=${JSON.stringify({ checkout: CFG.checkout, brand: CFG.brand, analytics: { ga4Id: AN.ga4Id || "", dataEndpoint: AN.dataEndpoint || "" } })};document.documentElement.classList.remove('no-js');</script>
 ${ld ? `<script type="application/ld+json">${JSON.stringify(ld)}</script>\n` : ""}</head>`;
 }
 
 // GA4 + Search Console tags — only emitted once the IDs are set in site.config.json.
-function analyticsTags() {
+function analyticsTags(opts) {
   let s = "";
   if (AN.gscVerification) s += `\n<meta name="google-site-verification" content="${esc(AN.gscVerification)}">`;
   // navigator.webdriver gate keeps headless/automation traffic (our own build
   // verifiers included) out of GA4 — it was drowning real-shopper data.
-  if (AN.ga4Id) s += `\n<script>if(!navigator.webdriver){var kge=document.createElement('script');kge.async=true;kge.src='https://www.googletagmanager.com/gtag/js?id=${esc(AN.ga4Id)}';document.head.appendChild(kge);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config','${esc(AN.ga4Id)}');}</script>`;
+  if (AN.ga4Id) s += `\n<script>if(!navigator.webdriver){var kge=document.createElement('script');kge.async=true;kge.src='https://www.googletagmanager.com/gtag/js?id=${esc(AN.ga4Id)}';document.head.appendChild(kge);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config','${esc(AN.ga4Id)}'${opts.canonical === ORIGIN + "/" ? ",['success','cancel'].includes(new URLSearchParams(location.search).get('checkout')) ? {ignore_referrer:true} : {}" : ""});}</script>`;
   return s;
 }
 
@@ -1074,26 +1074,30 @@ ${lines.map((l, i) => `  <text x="62" y="${titleY + i * (fsz + 12)}" font-size="
 </svg>`;
 }
 
-function postCard(p) {
-  return `<a class="post-card reveal" href="/blog/${p.slug}/">
-    <div class="post-thumb"><img src="${postImg(p)}" alt="${esc(p.meta.title || p.slug)}" loading="lazy"></div>
-    <div class="post-meta">${p.meta.tag ? `<span class="post-tag">${esc(p.meta.tag)}</span>` : ""}<span class="post-date">${fmtDate(p.meta.date)}</span></div>
-    <h2 class="post-card-title">${esc(p.meta.title || p.slug)}</h2>
-    <p>${esc(p.excerpt)}</p>
-    <span class="post-readmore">Read ${I.arrow}</span>
+const topic = p => ({ Guide: "Guides", Lists: "Guides", Explainers: "Guides" }[p.meta.tag] || p.meta.tag || "Culture");
+function postCard(p, index) {
+  return `<a class="story-card" data-topic="${esc(topic(p))}" href="/blog/${p.slug}/">
+    <div class="post-thumb"><img src="${postImg(p)}" alt="" width="1200" height="750" ${index ? 'loading="lazy"' : 'fetchpriority="high"'}></div>
+    <div class="story-copy">
+      <div class="story-meta">${esc(topic(p))} <span>${fmtDate(p.meta.date)}</span></div>
+      <h2>${esc(p.meta.title || p.slug)}</h2>
+      <p>${esc(p.excerpt)}</p>
+      <span class="story-link">Read story ${I.arrow}</span>
+    </div>
   </a>`;
 }
 
 function blogIndexPage() {
-  const [feat, ...rest] = posts;
+  const [feat] = posts;
+  const topics = ["All", ...new Set(posts.map(topic))];
   const body = `
-<section class="container shop-head">
-  <span class="eyebrow">The Journal</span>
-  <h1>Drops, guides<br>& culture</h1>
-  <p style="color:var(--ink-dim);max-width:60ch;margin-top:18px">Sizing guides, rep-vs-real breakdowns, styling, and the Yeezy/hypebeast news worth knowing — written for people who actually wear them.</p>
-</section>
-<section class="container" style="padding-bottom:120px">
-  ${posts.length ? `<div class="post-grid">${posts.map(postCard).join("")}</div>` : `<p style="color:var(--muted)">New stories dropping soon.</p>`}
+<section class="container journal">
+  <header><h1>The Journal<span>.</span></h1><a href="/size-guide/">Size guide ${I.arrow}</a></header>
+  <nav hidden aria-label="Filter stories" class="topics">
+    ${topics.map(t => `<button type="button" aria-pressed="${t === "All"}" data-filter="${esc(t)}">${esc(t)}</button>`).join("")}
+    <output aria-live="polite">${posts.length} stories</output>
+  </nav>
+  <div class="stories">${posts.map(postCard).join("")}</div>
   ${voteWidget()}
 </section>`;
   const blogLd = {
@@ -1133,17 +1137,22 @@ function blogPostPage(p) {
     mainEntity: p.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
   } : null;
   const body = `
-<article class="container post">
-  <div class="breadcrumb"><a href="/">Home</a> / <a href="/blog/">Blog</a> / <span>${esc(p.meta.title || p.slug)}</span></div>
-  <header class="post-header reveal">
-    ${p.meta.tag ? `<span class="post-tag">${esc(p.meta.tag)}</span>` : ""}
-    <h1>${esc(p.meta.title || p.slug)}</h1>
-    <p class="post-byline">Kicks on Deck · ${fmtDate(p.meta.date)}${updated !== p.meta.date ? ` · Updated ${fmtDate(updated)}` : ""}${p.meta.read ? ` · ${esc(p.meta.read)}` : ""}</p>
-  </header>
-  ${answer ? `<div class="quick-answer reveal"><span class="qa-label">Quick answer</span><p>${esc(answer)}</p></div>` : ""}
-  <div class="post-hero reveal"><img src="${postImg(p)}" alt="${esc(p.meta.title || "")}" width="1200" height="750" fetchpriority="high" decoding="async"></div>
-  <div class="post-body reveal">${p.html}</div>
-  ${related.length ? `<div class="section" style="padding-top:30px"><div class="section-head"><h2 style="font-size:clamp(1.4rem,3.5vw,2.2rem)">Shop the pairs</h2><a class="link-arrow" href="/shop/">All styles <span>${I.arrow}</span></a></div><div class="product-grid">${related.map((r, i) => card(r, i)).join("")}</div></div>` : ""}
+<article class="container feature">
+  <a class="story-link" href="/blog/">← The Journal</a>
+  <div class="feature-lead">
+    <header>
+      <div class="story-meta">${esc(topic(p))} <span>${esc(p.meta.read || Math.max(1, Math.ceil(words/220)) + " min read")}</span></div>
+      <h1>${esc(p.meta.title || p.slug)}</h1>
+      <p class="post-byline">Kicks on Deck · ${fmtDate(p.meta.date)}${updated !== p.meta.date ? ` · Updated ${fmtDate(updated)}` : ""}</p>
+      ${related.length ? `<a class="story-link" href="#pairs">Shop the pairs ↓</a>` : ""}
+    </header>
+    <div class="post-thumb"><img src="${postImg(p)}" alt="" width="1200" height="750" fetchpriority="high" decoding="async"></div>
+  </div>
+  <div class="reading">
+    ${answer ? `<div class="quick-answer"><span class="qa-label">${esc(!p.meta.answer && p.faq?.[0]?.q || "Quick answer")}</span><p>${esc(answer)}</p></div>` : ""}
+    <div class="post-body">${p.html}</div>
+  </div>
+  ${related.length ? `<div class="section" id="pairs" style="padding-top:30px"><div class="section-head"><h2 style="font-size:clamp(1.4rem,3.5vw,2.2rem)">Shop the pairs</h2><a class="link-arrow" href="/shop/">All styles <span>${I.arrow}</span></a></div><div class="product-grid">${related.map((r, i) => card(r, i)).join("")}</div></div>` : ""}
 </article>
 ${quizCTA()}
 ${captureBand()}
