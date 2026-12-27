@@ -352,7 +352,7 @@ function head(opts) {
 ${extraMeta}<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 ${SELF_FONTS ? "" : `<link rel="preconnect" href="https://fonts.googleapis.com">\n<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n`}<link rel="preconnect" href="https://cdn.shopify.com" crossorigin>
 ${preloadImg ? `<link rel="preload" as="image" href="${preloadImg}" fetchpriority="high">\n` : ""}${fontTags()}
-<link rel="stylesheet" href="/assets/styles.min.css?v=zebra2">
+<link rel="stylesheet" href="/assets/styles.min.css?v=banner3">
 ${extraCss}${analyticsTags()}
 <script>window.KOD_CONFIG=${JSON.stringify({ checkout: CFG.checkout, brand: CFG.brand, analytics: { ga4Id: AN.ga4Id || "", dataEndpoint: AN.dataEndpoint || "" } })};document.documentElement.classList.remove('no-js');</script>
 ${ld ? `<script type="application/ld+json">${JSON.stringify(ld)}</script>\n` : ""}</head>`;
@@ -384,7 +384,7 @@ function header(active = "") {
 function marquee() {
   const items = [POLICY.freeShippingLine, "1:1 craftsmanship", "Every pair inspected", `Dispatched in ${POLICY.dispatchHours}h`, `${POLICY.returnDays}-day returns`, "Secure Stripe checkout"];
   const span = items.map((t) => `<span>${t}</span>`).join("");
-  return `<div class="marquee" aria-hidden="true"><div class="marquee-track">${span}${span}</div></div>`;
+  return `<div class="marquee" aria-hidden="true"><div class="marquee-track">${span.repeat(4)}</div></div>`;
 }
 
 function drawerAndSearch() {
