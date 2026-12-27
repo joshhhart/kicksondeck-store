@@ -30,6 +30,29 @@
     index: i,
   });
   const gaCart = () => cart.map(gaItem);
+  const topics = $(".journal .topics");
+  if (topics) {
+    topics.hidden = false;
+    topics.addEventListener("click", event => {
+      const selected = event.target.closest("[data-filter]");
+      if (!selected) return;
+      const topic = selected.dataset.filter;
+      $$("[data-filter]", topics).forEach(b => b.setAttribute("aria-pressed", String(b === selected)));
+      let count = 0;
+      $$(".story-card").forEach(card => {
+        card.hidden = topic !== "All" && card.dataset.topic !== topic;
+        if (!card.hidden) count++;
+      });
+      $(".stories").classList.toggle("filtered", topic !== "All");
+      $("output", topics).textContent = count + (count === 1 ? " story" : " stories");
+    });
+  }
+  $(".feature")?.addEventListener("click", event => {
+    const link = event.target.closest("a");
+    if (link && link.origin === location.origin && /^\/(product|collection|shop)\//.test(link.pathname)) {
+      track("blog_shop_click", { article: location.pathname, destination: link.pathname });
+    }
+  });
   const source = new URLSearchParams(location.search).get("utm_source");
   if (/^chatgpt(\.com)?$/i.test(source) || (!source && /^https:\/\/(chatgpt\.com|chat\.openai\.com)\//i.test(document.referrer))) {
     track("chatgpt_landing", { landing_path: location.pathname });
@@ -60,7 +83,9 @@
     const q = (k, max = 200) => (sp.get(k) || "").trim().slice(0, max);
     let refHost = "";
     try { refHost = document.referrer ? new URL(document.referrer).hostname.replace(/^www\./, "") : ""; } catch {}
-    const external = !!refHost && refHost !== location.hostname.replace(/^www\./, "");
+    // A payment return continues the shopping visit, including after cancellation.
+    const paymentReturn = ["success", "cancel"].includes(sp.get("checkout"));
+    const external = !paymentReturn && !!refHost && refHost !== location.hostname.replace(/^www\./, "");
     const touch = {
       source: q("utm_source"), medium: q("utm_medium"), campaign: q("utm_campaign"),
       term: q("utm_term"), content: q("utm_content"), ref: q("ref", 60),
@@ -211,7 +236,11 @@
           }),
         });
         const data = await res.json().catch(() => ({}));
-        if (res.ok && data.url) { window.location.href = data.url; return; }
+        if (res.ok && data.url) {
+          track("checkout_redirect", { currency: "USD", value: subtotal(), items: gaCart() });
+          window.location.href = data.url;
+          return;
+        }
         throw new Error(data.error || ("HTTP " + res.status));
       } catch (err) {
         // A silent checkout failure is indistinguishable from "nobody wanted
@@ -235,6 +264,13 @@
   // Returning from a completed Stripe checkout: empty the bag and confirm.
   (() => {
     const sp = new URLSearchParams(location.search);
+    if (sp.get("checkout") === "cancel") {
+      track("checkout_cancel", { currency: "USD", value: subtotal() });
+      sp.delete("checkout");
+      history.replaceState({}, "", location.pathname + (sp.size ? "?" + sp : "") + location.hash);
+      if (cart.length) openCart();
+      return;
+    }
     if (sp.get("checkout") !== "success") return;
     // Close the loop in GA4: begin_checkout fired on the way out, so without
     // this the funnel ends at "went to Stripe" and every source looks like it
