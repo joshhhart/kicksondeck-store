@@ -352,7 +352,7 @@ function head(opts) {
 ${extraMeta}<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 ${SELF_FONTS ? "" : `<link rel="preconnect" href="https://fonts.googleapis.com">\n<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n`}<link rel="preconnect" href="https://cdn.shopify.com" crossorigin>
 ${preloadImg ? `<link rel="preload" as="image" href="${preloadImg}" fetchpriority="high">\n` : ""}${fontTags()}
-<link rel="stylesheet" href="/assets/styles.min.css">
+<link rel="stylesheet" href="/assets/styles.min.css?v=zebra2">
 ${extraCss}${analyticsTags()}
 <script>window.KOD_CONFIG=${JSON.stringify({ checkout: CFG.checkout, brand: CFG.brand, analytics: { ga4Id: AN.ga4Id || "", dataEndpoint: AN.dataEndpoint || "" } })};document.documentElement.classList.remove('no-js');</script>
 ${ld ? `<script type="application/ld+json">${JSON.stringify(ld)}</script>\n` : ""}</head>`;
@@ -447,7 +447,7 @@ function footer() {
   <p class="footer-disclaimer">Kicks on Deck sells independently produced footwear inspired by iconic silhouettes. We are not affiliated with, authorized by, or endorsed by adidas, Yeezy, Nike, or any trademark holder; all such marks belong to their respective owners. Products are marketed as replica ("rep") versions.</p>
   <div class="footer-giant" aria-hidden="true">ON DECK</div>
 </div></footer>
-<script src="/assets/app.js" defer></script>
+<script src="/assets/app.js?v=zebra2" defer></script>
 </body></html>`;
 }
 
@@ -477,32 +477,25 @@ function homePage() {
   featured = featured.slice(0, 8);
 
   const body = `
-<section class="hero" id="hero" data-hero3d="${HERO_GLB}">
-  <div class="hero-bg"><div class="hero-grid-lines"></div><div class="hero-glow" aria-hidden="true"></div><canvas class="hero-particles" id="hero-particles" aria-hidden="true"></canvas></div>
-  <a class="hero-link" href="/shop/" aria-label="Shop the rotation"></a>
-  <div class="hero-stage">
-    <div class="hero-ghost" aria-hidden="true"><span>350</span></div>
-    <div class="hero-podium" aria-hidden="true"></div>
-    <div class="hero-shoe">
-      <img class="hero-img" src="${HERO_IMG}" alt="${esc(hero.name)}" fetchpriority="high">
+<section class="spot" id="hero" data-hero3d="${HERO_GLB}">
+  <div class="container studio">
+    <div class="spec"><span>Featured pair</span> / YZ Boost 350 V2</div>
+    <h1>Zebra<span>.</span></h1>
+    <div class="turntable">
+      <img src="${HERO_IMG}" alt="${esc(hero.name)}" fetchpriority="high">
+      <button hidden type="button" id="spin">Pause spin</button>
     </div>
-    <div class="container hero-content">
-      <p class="eyebrow reveal in">SNEAKER CULTURE <span class="dot">●</span> NO MARKUP</p>
-      <h1><span class="line"><span>Kicks</span></span><span class="line"><span class="outline">on</span> <span class="volt shiny-text">Deck</span></span></h1>
-      <div class="hero-sub">
-        <p>Grail silhouettes, 1:1 craftsmanship, honest prices. ${products.length} styles in rotation — built to wear, not to flip.</p>
-        <div class="hero-cta"><a class="btn btn-volt btn-lg" href="/shop/">Shop the rotation ${I.arrow}</a><a class="btn btn-ghost btn-lg" href="/collection/350-v2/">350 V2 →</a><button class="btn btn-ghost btn-lg hero-3d-btn" type="button" id="hero-3d-btn" hidden>Spin it in 3D</button></div>
-      </div>
+    <div class="buy-pair">
+      <p>Black and white stripes. Red stitching.<br>A 1:1 replica of the Zebra 350 V2.</p>
+      <a class="btn btn-volt btn-lg" href="/product/${hero.slug}/">Select size · ${money(hero.minPrice)} ${I.arrow}</a>
+      <a class="browse" href="/shop/">Shop all styles</a>
     </div>
-    <div class="hero-readout" aria-hidden="true"><span class="ro-k">Now spinning</span><span class="ro-v">${esc(hero.name)}</span></div>
   </div>
 </section>
-
-<section class="stats">
-  <div class="stat reveal"><div class="num"><span class="volt" data-countup="${products.length}">${products.length}</span></div><div class="lbl">Styles in stock</div></div>
-  <div class="stat reveal" data-d="1"><div class="num">1:1</div><div class="lbl">Craftsmanship</div></div>
-  <div class="stat reveal" data-d="2"><div class="num"><span data-countup="${POLICY.dispatchHours}">${POLICY.dispatchHours}</span><span class="volt">h</span></div><div class="lbl">Dispatch window</div></div>
-  <div class="stat reveal" data-d="3"><div class="num"><span data-countup="${POLICY.returnDays}">${POLICY.returnDays}</span>d</div><div class="lbl">Returns window</div></div>
+<div class="assurances"><span>${I.truck} Ships in ${POLICY.dispatchHours}h</span><span>${I.shield} ${POLICY.returnDays}-day returns</span><span>${I.globe} ${POLICY.freeShippingLine}</span></div>
+<section class="section container" style="padding-top:48px">
+  <div class="section-head"><div><span class="eyebrow">Shop the collection</span><h2>Featured pairs</h2></div><a class="link-arrow" href="/shop/">View all ${products.length} <span>${I.arrow}</span></a></div>
+  <div class="product-grid">${featured.map((p, i) => card(p, i)).join("")}</div>
 </section>
 
 <section class="section container">
@@ -516,11 +509,6 @@ function homePage() {
       <div class="c-meta"><span class="c-tag">${c.tagline}</span><span class="c-count">${String(c.count).padStart(2, "0")} styles</span></div>
     </a>`).join("")}
   </div>
-</section>
-
-<section class="section container" style="padding-top:0">
-  <div class="section-head"><div><span class="eyebrow">Most wanted</span><h2>On rotation</h2></div><a class="link-arrow" href="/shop/">View all ${products.length} <span>${I.arrow}</span></a></div>
-  <div class="product-grid">${featured.map((p, i) => card(p, i)).join("")}</div>
 </section>
 
 <section class="section container">
@@ -633,6 +621,7 @@ function productPage(p) {
   const descPlain = variantTag + trimDesc(cleanSentence(`${leadText} ${bullets.join(". ")}`), 600 - variantTag.length).replace(/…$/, "");
   const desc = leadText.split(/\n\n+/).map((t) => `<p>${esc(t.trim())}</p>`).join("")
     + (bullets.length ? `<h3>Spec</h3><ul>${bullets.map((b) => `<li>${esc(b)}</li>`).join("")}</ul>` : "");
+  const guide = { "350-v2": "350-v2", "foam-rnnr": "foam-runner", slides: "slides" }[p.collection];
   const sectionLabel = acc ? "Select option" : "Select size";
   const pdata = { id: p.id, slug: p.slug, name: p.name, image: p.image, price: p.minPrice, collection: colTitle(p.collection), variants: vs.map((v) => ({ id: v.id, size: v.size })) };
   const related = products.filter((x) => x.collection === p.collection && x.id !== p.id).slice(0, 4);
@@ -711,8 +700,8 @@ function productPage(p) {
 <section class="container pdp">
   <div class="breadcrumb"><a href="/">Home</a> / <a href="/collection/${p.collection}/">${colTitle(p.collection)}</a> / <span>${esc(p.name)}</span></div>
   <div class="pdp-grid">
-    <div class="pdp-media reveal">${refl ? `<span class="badge volt floatbadge">Reflective ✦</span>` : ""}<img src="${imgW(p.image, 1000)}"${srcset(p.image, [600, 900, 1200]) ? ` srcset="${srcset(p.image, [600, 900, 1200])}" sizes="(max-width: 900px) 100vw, 50vw"` : ""} alt="${esc(p.name)} — ${esc(colTitle(p.collection))} in ${esc(colorway(p))}, side profile" width="900" height="900" fetchpriority="high" decoding="async"></div>
-    <div class="pdp-info reveal" data-d="1">
+    <div class="pdp-media">${refl ? `<span class="badge volt floatbadge">Reflective ✦</span>` : ""}<img src="${imgW(p.image, 1000)}"${srcset(p.image, [600, 900, 1200]) ? ` srcset="${srcset(p.image, [600, 900, 1200])}" sizes="(max-width: 900px) 100vw, 50vw"` : ""} alt="${esc(p.name)} — ${esc(colTitle(p.collection))} in ${esc(colorway(p))}, side profile" width="900" height="900" fetchpriority="high" decoding="async"></div>
+    <div class="pdp-info" data-d="1">
       <span class="eyebrow">${colTitle(p.collection)}${refl ? " · Reflective" : ""}</span>
       <h1>${esc(p.name)}</h1>
       <div class="pdp-price">${money(p.minPrice)}${p.variants[0]?.compareAt ? `<span class="was">${money(p.variants[0].compareAt)}</span>` : ""}</div>
@@ -726,7 +715,7 @@ function productPage(p) {
         <div><dt>Returns</dt><dd>${POLICY.returnDays} days from delivery, unworn</dd></div>
       </dl>
       <div class="pdp-section">
-        <div class="lbl"><span>${sectionLabel}</span><span>${acc ? "" : "Unisex · US / EU"}</span></div>
+        <div class="lbl"><span>${sectionLabel}</span>${guide ? `<a class="fit-link" href="/blog/yeezy-${guide}-sizing/">Size guide</a>` : ""}<span>${acc ? "" : "Unisex · US / EU"}</span></div>
         ${single ? `<p style="color:var(--muted);font-family:var(--font-mono);font-size:.8rem">One size · ${esc(vs[0]?.size || "Standard")}</p>` :
         `<div class="size-grid">${vs.map((v) => `<button class="size-btn" data-vid="${v.id}" data-size="${esc(v.size)}" data-price="${v.price}">${esc(v.main)}${v.sub ? `<small>${esc(v.sub)}</small>` : ""}</button>`).join("")}</div>`}
         ${fitNote(p)}

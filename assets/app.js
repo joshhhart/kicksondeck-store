@@ -30,6 +30,12 @@
     index: i,
   });
   const gaCart = () => cart.map(gaItem);
+  const source = new URLSearchParams(location.search).get("utm_source");
+  if (/^chatgpt(\.com)?$/i.test(source) || (!source && /^https:\/\/(chatgpt\.com|chat\.openai\.com)\//i.test(document.referrer))) {
+    track("chatgpt_landing", { landing_path: location.pathname });
+  }
+  document.querySelectorAll(".buy-pair a").forEach(link =>
+    link.addEventListener("click", () => track("hero_click", { destination: link.pathname })));
   async function postData(path, payload) {
     if (!DATA_EP) return { ok: false, skipped: true };
     try {
@@ -509,43 +515,6 @@
     window.addEventListener("resize", reset, { passive: true });
   })();
 
-  // Particles — drifting volt field behind the hero, lightly cursor-reactive
-  (() => {
-    // Skip the particle field when the 3D hero will take over (it overlaps the
-    // 3D scene with messy connecting lines). Mirrors the 3D-hero eligibility.
-    const heroEl = document.getElementById("hero");
-    const willBe3d = heroEl && heroEl.dataset.hero3d && !(navigator.connection && navigator.connection.saveData) && matchMedia("(min-width: 1024px)").matches;
-    const cv = $("#hero-particles"); if (!cv || reduceMotion || willBe3d) return;
-    const ctx = cv.getContext("2d"); if (!ctx) return;
-    let w = 0, h = 0, dpr = 1, parts = [], raf = 0; const mouse = { x: -999, y: -999 };
-    const count = () => Math.min(64, Math.round(window.innerWidth / 24));
-    function size() {
-      dpr = Math.min(2, window.devicePixelRatio || 1);
-      const r = cv.getBoundingClientRect(); w = r.width; h = r.height;
-      cv.width = w * dpr; cv.height = h * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    }
-    function init() { size(); parts = Array.from({ length: count() }, () => ({ x: Math.random() * w, y: Math.random() * h, vx: (Math.random() - 0.5) * 0.25, vy: (Math.random() - 0.5) * 0.25, r: Math.random() * 1.6 + 0.4 })); }
-    function frame() {
-      ctx.clearRect(0, 0, w, h);
-      for (const p of parts) {
-        p.x += p.vx; p.y += p.vy;
-        if (p.x < 0) p.x = w; if (p.x > w) p.x = 0; if (p.y < 0) p.y = h; if (p.y > h) p.y = 0;
-        const near = Math.hypot(p.x - mouse.x, p.y - mouse.y) < 120;
-        ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, 6.283);
-        ctx.fillStyle = near ? "rgba(216,255,62,0.9)" : "rgba(216,255,62,0.32)"; ctx.fill();
-      }
-      for (let i = 0; i < parts.length; i++) for (let j = i + 1; j < parts.length; j++) {
-        const a = parts[i], b = parts[j], d = Math.hypot(a.x - b.x, a.y - b.y);
-        if (d < 92) { ctx.globalAlpha = (1 - d / 92) * 0.12; ctx.strokeStyle = "#d8ff3e"; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke(); ctx.globalAlpha = 1; }
-      }
-      raf = requestAnimationFrame(frame);
-    }
-    init(); frame();
-    window.addEventListener("resize", () => { cancelAnimationFrame(raf); init(); frame(); }, { passive: true });
-    window.addEventListener("mousemove", (e) => { const r = cv.getBoundingClientRect(); mouse.x = e.clientX - r.left; mouse.y = e.clientY - r.top; }, { passive: true });
-    window.addEventListener("mouseout", () => { mouse.x = mouse.y = -999; }, { passive: true });
-  })();
-
   // Count Up — stats tick up when scrolled into view
   (() => {
     const els = $$("[data-countup]"); if (!els.length) return;
@@ -618,103 +587,39 @@
   renderCart();
 })();
 
-/* ===== 3D scroll hero: spin the Yeezy on scroll, then exit. Desktop + motion only. ===== */
-(function () {
-  var hero = document.getElementById("hero");
-  if (!hero) return;
-  var glb = hero.getAttribute("data-hero3d");
-  if (!glb) return;
-  // Guardrails: skip on reduced-motion or data-saver. Runs on mobile too (the
-  // showcase is a fixed blur/fade, no scroll-driven motion).
-  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-  if (navigator.connection && navigator.connection.saveData) return;
-  // Skip the 3D showcase entirely on slow connections — model-viewer plus the
-  // GLB is several hundred KB of third-party payload competing with the hero
-  // image for the LCP, and the static hero it falls back to is already good.
-  var conn = navigator.connection;
-  if (conn && /(^|-)2g$/.test(conn.effectiveType || "")) return;
-
-  // Load the viewer once the browser is idle so it never delays first paint.
-  var boot = function () {
-    var script = document.createElement("script");
-    script.type = "module";
-    script.src = "https://unpkg.com/@google/model-viewer@3.5.0/dist/model-viewer.min.js";
-    document.head.appendChild(script);
-  };
-  // Opt-in, desktop only: 250 KB of model-viewer plus a 1.7 MB mesh was the
-  // single biggest main-thread cost on the site (Lighthouse: ~158 s simulated
-  // TBT on desktop) and it hid the brand statement behind a spinning shoe.
-  // The static hero is the first impression; "Spin it in 3D" loads the
-  // showcase on request for people who want to play with it.
-  const bigScreen = matchMedia("(min-width: 1024px)").matches;
-  const capable = (navigator.deviceMemory || 8) >= 4 && (navigator.hardwareConcurrency || 8) >= 4;
-  const btn = document.getElementById("hero-3d-btn");
-  if (!bigScreen || !capable || !btn) return;
-  btn.hidden = false;
-  let booted = false;
-  btn.addEventListener("click", function () { if (booted) return; booted = true; btn.textContent = "Loading 3D…"; btn.disabled = true; boot(); }, { once: true });
-
-  var shoe = hero.querySelector(".hero-shoe");
-  var stage = hero.querySelector(".hero-stage");
-  var cta = hero.querySelector(".hero-cta");
-  var mv = document.createElement("model-viewer");
-  mv.className = "hero-mv";
-  mv.setAttribute("src", glb);
-  // Slow turntable showcase — no scroll-driven spinning.
-  mv.setAttribute("auto-rotate", "");
-  mv.setAttribute("auto-rotate-delay", "0");
-  mv.setAttribute("rotation-per-second", "22deg");
-  mv.setAttribute("interaction-prompt", "none");
-  mv.setAttribute("camera-orbit", "-30deg 82deg auto");
-  mv.setAttribute("field-of-view", "28deg");
-  // Punchier, more dynamic studio lighting: higher exposure, filmic tone map,
-  // crisper contact shadow for dimensionality and reflective highlights.
-  mv.setAttribute("exposure", "1.05");
-  mv.setAttribute("shadow-intensity", "1.35");
-  mv.setAttribute("shadow-softness", "0.5");
-  mv.setAttribute("environment-image", "neutral");
-  mv.setAttribute("tone-mapping", "aces");
-  mv.setAttribute("aria-hidden", "true");
-  // Attach + switch layouts only once the viewer script is requested.
-  const origBoot = boot;
-  boot = function () { origBoot(); shoe.appendChild(mv); hero.classList.add("hero--3d"); startShowcase(); };
-  function startShowcase() {
-
-  // Reveal the CTAs after the showcase establishes (or on first scroll).
-  var revealed = false;
-  function revealCta() { if (!revealed && cta) { revealed = true; cta.classList.add("is-in"); } }
-  setTimeout(revealCta, 1500);
-
-  // Failsafe: if the model doesn't load (slow device / blocked CDN), revert to
-  // the original static hero so no one gets a broken hero.
-  var failsafe = setTimeout(function () {
-    if (!hero.classList.contains("hero--3d-ready")) {
-      hero.classList.remove("hero--3d");
-      if (mv && mv.parentNode) mv.parentNode.removeChild(mv);
-      window.removeEventListener("scroll", onScroll);
-      if (cta) cta.classList.add("is-in");
-    }
-  }, 7000);
-  mv.addEventListener("load", function () {
-    clearTimeout(failsafe);
-    hero.classList.add("hero--3d-ready");
-    update();
-  });
-
-  var ticking = false;
-  function update() {
-    // Fade the whole showcase out as it scrolls away (no spin tied to scroll).
-    var ex = Math.min(1, Math.max(0, window.scrollY / (window.innerHeight * 0.7)));
-    stage.style.setProperty("--ex", ex.toFixed(3));
-    stage.style.setProperty("--gx", (Math.min(1, window.scrollY / window.innerHeight) * 70).toFixed(1));
-    ticking = false;
+// Keep the poster in place until the viewer reports a visible model.
+(async () => {
+  const hero = document.querySelector("[data-hero3d]");
+  if (!hero || navigator.connection?.saveData) return;
+  const stage = hero.querySelector(".turntable");
+  const toggle = stage.querySelector("button");
+  const viewer = document.createElement("model-viewer");
+  function fallback() {
+    stage.classList.remove("ready");
+    toggle.hidden = true;
+    viewer.remove();
   }
-  function onScroll() {
-    if (window.scrollY > 20) revealCta();
-    if (!ticking) { ticking = true; requestAnimationFrame(update); }
-  }
-  window.addEventListener("scroll", onScroll, { passive: true });
-
-  window.addEventListener("resize", onScroll, { passive: true });
-  }
+  try {
+    await import("/assets/3d/model-viewer.min.js");
+    viewer.src = hero.dataset.hero3d;
+    viewer.alt = stage.querySelector("img").alt;
+    viewer.cameraControls = true;
+    viewer.disableZoom = true;
+    viewer.cameraOrbit = "-26deg 78deg auto";
+    viewer.rotationPerSecond = "16deg";
+    viewer.autoRotateDelay = 0;
+    viewer.autoRotate = !matchMedia("(prefers-reduced-motion: reduce)").matches;
+    viewer.shadowIntensity = 1;
+    viewer.interactionPrompt = "none";
+    const label = () => toggle.textContent = viewer.autoRotate ? "Ⅱ  Pause spin" : "▷  Spin shoe";
+    label();
+    toggle.onclick = () => { viewer.autoRotate = !viewer.autoRotate; label(); };
+    viewer.addEventListener("error", fallback);
+    viewer.addEventListener("load", () => requestAnimationFrame(() => {
+      if (!viewer.isConnected) return;
+      stage.classList.add("ready");
+      toggle.hidden = false;
+    }));
+    stage.append(viewer);
+  } catch { fallback(); }
 })();
