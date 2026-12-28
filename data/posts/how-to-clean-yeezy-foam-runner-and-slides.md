@@ -1,4 +1,6 @@
 ---
+cover: /assets/journal/foamclean.webp
+coverAlt: A damp cloth cleaning a sand Foam Runner next to a cream Slide
 title: How to Clean Yeezy Foam Runners & Slides (Without Wrecking the Foam)
 seoTitle: How to Clean Yeezy Foam Runners & Slides
 date: 2026-07-04
@@ -12,8 +14,6 @@ products: [mist-yz-foam-rnnr, onyx-yz-slide, shoe-brush-with-automatic-liquid-di
 Foam Runners and Slides are one-piece EVA foam — no knit, no stitching, no boost sole. That's exactly why people baby the wrong parts of the cleaning process and skip the parts that matter. Dirt sits *in* the textured surface, not on top of it, and the wrong cleaner leaves grey blotches that never fully lift. Here's the method that actually works.
 
 
-![the Mist Foam Runner](https://cdn.shopify.com/s/files/1/0557/4570/8145/products/REP-VERSION-Mist-Yeezy-Foam-RNNR-Running-Shoes.webp?v=1697957669)
-
 ## What you actually need
 
 - Lukewarm water, never hot
@@ -21,8 +21,8 @@ Foam Runners and Slides are one-piece EVA foam — no knit, no stitching, no boo
 - A few drops of mild soap or dish soap — no bleach, no magic eraser
 - A microfiber towel
 
+![A soft brush and shoe care tools laid out beside white sneakers](https://images.unsplash.com/photo-1636262899511-dc5865c774dc?w=1350&fit=max&fm=webp&q=82)
 
-![the Onyx Slide](https://cdn.shopify.com/s/files/1/0557/4570/8145/products/REP-VERSION-Onyx-Yeezy-Slide-Shoes.webp?v=1697957713)
 
 ## The method
 
@@ -41,5 +41,7 @@ Grass and mud are the two repeat offenders — they bind to EVA foam almost like
 ## Keep them looking new
 
 A 30-second rinse-and-brush after any wear near grass, sand, or mud keeps stains from setting. Store both silhouettes flat rather than crammed in a bag — folded foam creases in a way that doesn't bounce back the way knit does.
+
+![Cream and sand Slides beside a linen shirt and woven bag](/assets/journal/earth.webp)
 
 Not sure which slip-on fits your rotation? The [60-second quiz](/quiz/) will match you to a pair, and the [Foam Runner](/collection/foam-rnnr/) vs [Slides](/collection/slides/) breakdown covers sizing and where each one actually gets worn. Cast your vote on the [next restock](/#vote) while you're at it.

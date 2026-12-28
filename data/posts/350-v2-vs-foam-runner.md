@@ -1,4 +1,6 @@
 ---
+cover: /assets/journal/versus.webp
+coverAlt: A zebra knit 350 and a charcoal Foam Runner side by side on concrete steps
 title: 350 V2 vs Foam Runner — Which Should You Cop?
 description: 350 V2 vs Foam Runner sizing, comfort, style, pros and cons — honest advice on which Yeezy silhouette fits your rotation.
 date: 2026-06-28
@@ -12,11 +14,11 @@ The 350 V2 and the Foam Runner are both easy to recognize from across the room, 
 If you're trying to pick one pair, the real question is not which silhouette is louder. It is where you plan to wear it, how much structure you want underfoot, and whether you enjoy explaining your shoes to people at gas stations.
 
 
-![the Zebra 350 V2](https://cdn.shopify.com/s/files/1/0557/4570/8145/products/REP-VERSION-Zebra-Yeezy-Boost-350-V2-Running-Shoes.webp?v=1738037384)
-
 ## The case for the 350 V2
 
 The 350 V2 is the safer daily driver. You get a Primeknit upper, a boost midsole, a low profile, and enough shape to look like an actual sneaker instead of a fossil someone found behind a space heater. It works with sweats, cargos, denim, shorts, airport fits, and the classic “I had five minutes to get dressed but still care” uniform.
+
+![Pale knit 350s worn with dark track pants on a wooden bench](https://images.unsplash.com/photo-1566138702430-e9de69726fe3?w=1350&fit=max&fm=webp&q=82)
 
 Comfort is the big sell. Boost still feels soft without turning into mush, and the knit upper flexes around your foot instead of fighting it. Compared with a Foam Runner, the 350 V2 feels more locked in. You can walk all day, drive, travel, and move through real life without your heel doing freelance work.
 
@@ -25,11 +27,11 @@ The downside is maintenance. Primeknit collects dust, light colorways show every
 Sizing is straightforward: go true-to-size for most pairs if you like a snug knit fit. If your feet are wide or you hate toe pressure, go up a half size. The 350 V2 should feel secure, not cramped. If your toes are plotting legal action, you bought too small.
 
 
-![the Onyx Foam Runner](https://cdn.shopify.com/s/files/1/0557/4570/8145/products/REP-VERSION-Onyx-Yeezy-Foam-RNNR-Running-Shoes.webp?v=1697957735)
-
 ## The case for the Foam Runner
 
 The Foam Runner is maximum comfort with minimum ceremony. It is one-piece EVA foam, no laces, no tongue, no knit, no drama. Slide in, go outside, pretend it was intentional. The shape is chunky, ventilated, and more casual than almost anything else in the rotation.
+
+![Mineral blue Foam Runners showing the molded vents against coastal rock](/assets/journal/foamsolo.webp)
 
 Underfoot, it feels different from boost. Foam Runner comfort is more about lightweight cushioning and an easy step than plush bounce. It is great for errands, travel days, beach runs, post-gym fits, and the kind of Sunday where “outfit” means clean socks. It also has real grip and more structure than a standard slide, which is why people who roast them usually end up borrowing them.
 

@@ -1,4 +1,6 @@
 ---
+cover: /assets/journal/foamfit.webp
+coverAlt: Charcoal Foam Runners worn with cream socks and cuffed jeans
 title: Yeezy Foam Runner Sizing — Do They Run Big or Small?
 date: 2026-06-20
 tag: Sizing
@@ -11,14 +13,10 @@ products: [onyx-yz-foam-rnnr, ararat-yz-foam-rnnr]
 The Yeezy Foam Runner is the comfiest thing in the Yeezy lineup and the most-returned because of one thing: **sizing**. It only comes in whole sizes, the foam is rigid at first, and the fit doesn't match a normal sneaker. Here's the no-guesswork version.
 
 
-![the Onyx Foam Runner](https://cdn.shopify.com/s/files/1/0557/4570/8145/products/REP-VERSION-Onyx-Yeezy-Foam-RNNR-Running-Shoes.webp?v=1697957735)
-
 ## Do Foam Runners run big or small?
 
 They run **big**, especially in whole-size-up territory. The molded foam has a roomy toe box and a wide footbed.
 
-
-![the Ararat Foam Runner](https://cdn.shopify.com/s/files/1/0557/4570/8145/products/REP-VERSION-Ararat-Yeezy-Foam-RNNR-Running-Shoes.webp?v=1697957846)
 
 ## The simple rule
 
@@ -30,9 +28,14 @@ They run **big**, especially in whole-size-up territory. The molded foam has a r
 
 Foam Runners are **wide**. If you have narrow feet, they'll feel loose even at the right length — that's normal, the strap-free design just sits differently. Wide-footed people love them for exactly this reason.
 
+
+![Mineral blue Foam Runners showing the molded vents against coastal rock](/assets/journal/foamsolo.webp)
+
 ## Socks or no socks?
 
 The foam can feel firm against bare skin on day one and softens with wear. A thin sock kills the break-in discomfort without changing your size. Most people end up wearing them barefoot once broken in.
+
+![Sand Foam Runners and bone Slides on a sunlit pool deck](/assets/journal/summer.webp)
 
 > TL;DR: half size → size down. Whole size → true to size. When unsure, size down — a slightly snug Foam Runner beats a clown-shoe one.
 

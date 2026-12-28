@@ -1,4 +1,6 @@
 ---
+cover: /assets/journal/knitcolor.webp
+coverAlt: Zebra, grey and cream knit sneakers laid out with color swatches
 title: Every Yeezy 350 V2 Colorway, Explained (2026 Visual Guide)
 date: 2026-06-24
 tag: Guides
@@ -11,8 +13,6 @@ products: [zebra-yz-boost-350-v2, beluga-2-0-yz-boost-350-v2, cream-yz-boost-350
 The Yeezy Boost 350 V2 is the most recognizable silhouette of the last decade — and also the most confusing, because there are *dozens* of colorways and the names rarely tell you what the shoe actually looks like. This is the map.
 
 
-![the Zebra 350 V2](https://cdn.shopify.com/s/files/1/0557/4570/8145/products/REP-VERSION-Zebra-Yeezy-Boost-350-V2-Running-Shoes.webp?v=1738037384)
-
 ## The icons everyone knows
 
 A handful of colorways did the heavy lifting for the 350 V2's fame:
@@ -22,11 +22,11 @@ A handful of colorways did the heavy lifting for the 350 V2's fame:
 - **Bred** — triple black with a red stripe. The stealth flex.
 
 
-![the Cream 350 V2](https://cdn.shopify.com/s/files/1/0557/4570/8145/products/REP-VERSION-Cream-Yeezy-Boost-350-V2-Running-Shoes.webp?v=1697959127)
-
 ## The quiet ones that age best
 
 The loud pairs get the likes, but the muted runs get worn the most:
+
+![Cream knit sneakers resting on an oak bench in indirect window light](/assets/journal/cream.webp)
 
 - **[Cream / Triple White](/product/cream-yz-boost-350-v2/)** — all-white, no stripe. Goes with everything, scuffs are part of the charm.
 - **Bone, Sand Taupe, Natural** — earth tones that disappear into any fit. These are the "I just throw them on" pairs.
@@ -34,6 +34,9 @@ The loud pairs get the likes, but the muted runs get worn the most:
 ## Reflective vs non-reflective
 
 Several colorways come in a **reflective** version, where the threads in the upper light up under a camera flash or headlights. The [Static Reflective](/product/static-reflective-yz-boost-350-v2/) is the cleanest example — daylight clean, nighttime loud. If you shoot a lot of content or just like a hidden detail, the reflective tax is worth it.
+
+
+![Patterned knit sneakers worn over dark water](https://images.unsplash.com/photo-1513531926349-466f15ec8cc7?w=1350&fit=max&fm=webp&q=82)
 
 ## Mono runs
 

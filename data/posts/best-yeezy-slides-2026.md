@@ -1,4 +1,6 @@
 ---
+cover: /assets/journal/slidestop.webp
+coverAlt: A pair of black Slides on a wooden boardwalk by the beach
 title: Best Yeezy Slides to Buy in 2026 (Every Colorway Ranked)
 date: 2026-07-10
 tag: Lists
@@ -10,8 +12,6 @@ products: [onyx-yz-slide, pure-restock-yz-slide, bone-yz-slide, enflame-orange-y
 
 Slides get overlooked next to the 350 V2 and Foam Runner, but they're the silhouette people actually reach for the most — no laces, no break-in, straight from the shower to the mailbox. If you're buying one pair this year, here's the order that actually makes sense.
 
-![the Onyx Yeezy Slide](https://cdn.shopify.com/s/files/1/0557/4570/8145/products/REP-VERSION-Onyx-Yeezy-Slide-Shoes.webp?v=1697957713)
-
 ## 1. Onyx — the safest pair you'll ever own
 
 [Onyx](/product/onyx-yz-slide/) is all-black, zero contrast, and hides wear better than any other colorway on this list. If you only ever buy one Slide, this is it.
@@ -20,6 +20,9 @@ Slides get overlooked next to the 350 V2 and Foam Runner, but they're the silhou
 
 [Pure](/product/pure-restock-yz-slide/) reads clean without the upkeep of true white — a soft, bone-adjacent matte that goes under literally anything.
 
+
+![Cream and sand Slides beside a linen shirt and woven bag](/assets/journal/earth.webp)
+
 ## 3. Bone — the warmer everyday neutral
 
 [Bone](/product/bone-yz-slide/) is Pure's sandier cousin and photographs best against tanned skin and summer denim. The connoisseur's neutral pick.
@@ -27,6 +30,9 @@ Slides get overlooked next to the 350 V2 and Foam Runner, but they're the silhou
 ## 4. Enflame Orange — the one you buy on purpose
 
 Once the neutrals are covered, [Enflame Orange](/product/enflame-orange-yz-slide/) is the move — the loudest colorway in the lineup, worn best against all-black or all-white.
+
+
+![Ivory, ochre, orange and black Slides arranged on concrete](/assets/journal/slidecolor.webp)
 
 ## What are the best Yeezy Slide colors to start with?
 

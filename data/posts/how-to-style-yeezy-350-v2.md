@@ -1,4 +1,6 @@
 ---
+cover: /assets/journal/knitstyle.webp
+coverAlt: A charcoal jacket and relaxed denim paired with patterned 350s on a city street
 title: How to Style the Yeezy 350 V2 — 7 Outfits That Actually Work
 date: 2026-06-29
 tag: Styling
@@ -11,14 +13,12 @@ products: [zebra-yz-boost-350-v2, cream-yz-boost-350-v2, beluga-2-0-yz-boost-350
 The 350 V2 is the rare sneaker that works with almost anything in your closet — which is exactly why people get lazy with it. The shoe does most of the heavy lifting; your only job is to not get in its way. Get the proportions right and a neutral pair quietly upgrades a fit you threw on in five minutes. Here are seven that work.
 
 
-![the Zebra 350 V2](https://cdn.shopify.com/s/files/1/0557/4570/8145/products/REP-VERSION-Zebra-Yeezy-Boost-350-V2-Running-Shoes.webp?v=1738037384)
-
 ## 1. The tonal sweat set
 
 Matching sweats plus a tonal pair is the easiest win there is. An off-white or grey set with a [Cream 350](/product/cream-yz-boost-350-v2/) reads clean and put-together without trying. Keep everything in the same temperature — warm neutrals together, cool greys together — and it looks deliberate instead of "laundry day."
 
+![Pale knit 350s worn with dark track pants on a wooden bench](https://images.unsplash.com/photo-1566138702430-e9de69726fe3?w=1350&fit=max&fm=webp&q=82)
 
-![the Cream 350 V2](https://cdn.shopify.com/s/files/1/0557/4570/8145/products/REP-VERSION-Cream-Yeezy-Boost-350-V2-Running-Shoes.webp?v=1697959127)
 
 ## 2. Straight denim, cuffed once
 
@@ -31,6 +31,9 @@ Knee-length or tailored shorts plus a neutral 350 is the warm-weather uniform. G
 ## 4. Loud pair, quiet fit
 
 If the colorway is doing the talking — Zebra, or the cool-grey-and-orange [Beluga 2.0](/product/beluga-2-0-yz-boost-350-v2/) — mute everything else. Black, grey, or stone basics let the shoe be the loudest thing in the photo. One statement piece per fit; the 350 is happy to be it.
+
+
+![A bright green knit sneaker held up in profile](https://images.unsplash.com/photo-1581292551310-d820f76a2f95?w=1350&fit=max&fm=webp&q=82)
 
 ## 5. Techwear and utility
 

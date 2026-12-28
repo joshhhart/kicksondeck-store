@@ -1,4 +1,6 @@
 ---
+cover: /assets/journal/slidefit.webp
+coverAlt: Side view of a socked foot in a brown Slide showing heel and toe clearance
 title: Yeezy Slides Sizing — Do They Run Big or Small?
 date: 2026-07-01
 tag: Sizing
@@ -11,14 +13,10 @@ products: [bone-yz-slide, core-yz-slide]
 Yeezy Slides are the easiest shoe in the lineup to *wear* and the easiest one to *size wrong*. The question everyone types before they buy is the same: **do Yeezy Slides run big or small?** Short answer — they run big, and they only come in whole sizes, which is the whole reason people get it wrong. Here's the no-return version.
 
 
-![the Bone Slide](https://cdn.shopify.com/s/files/1/0557/4570/8145/products/REP-VERSION-Bone-Yeezy-Slide-Shoes.webp?v=1697957931)
-
 ## Do Yeezy Slides run big or small?
 
 **They run big.** A slide has no laces and no knit to hug your foot, so a size that's even slightly long slaps at the heel and hangs off the toe. Most people take their Yeezy Slides **a full size down** from their normal sneaker size. If you wear a US 10 in the [350 V2](/collection/350-v2/), you're almost always a **9** in [slides](/collection/slides/).
 
-
-![the Core Slide](https://cdn.shopify.com/s/files/1/0557/4570/8145/products/REP-VERSION-Core-Yeezy-Slide-Shoes.webp?v=1697957956)
 
 ## The whole-size-only problem
 
@@ -35,9 +33,14 @@ Here's the catch that trips everyone up: **Yeezy Slides come in whole sizes only
 
 The strap feels **tight the first few wears** — that's normal and by design. The foam relaxes and the strap gives a little within a week, so don't size up to escape a snug strap on day one. If the strap is comfortable *immediately* out of the box, the slide is probably too big. The [Core](/product/core-yz-slide/) and [Bone](/product/bone-yz-slide/) are the two that go with everything, so they're the safest first pair to dial your size on.
 
+
+![A pair of black Slides on a wooden boardwalk by the beach](/assets/journal/slidestop.webp)
+
 ## How your foot should sit
 
 Dialed-in fit: your foot fills the footbed edge to edge, heel near the back lip, toes just short of the front. A little foam showing at the front is fine — a *lot* means size down. You want the slide to move *with* your foot, not flop a beat behind it.
+
+![Black Slides styled with a white tee, olive cargo shorts and crew socks](/assets/journal/fitstyle.webp)
 
 > TL;DR: Yeezy Slides **run big**. Go **one full size down** (US 10 → slide 9). Half sizes **round down**. Wide feet only drop a **half**. The strap is tight at first and loosens — don't size up to fix it.
 

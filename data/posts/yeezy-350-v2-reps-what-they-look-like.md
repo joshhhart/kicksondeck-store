@@ -1,16 +1,16 @@
 ---
+cover: https://images.unsplash.com/photo-1542818212-9899bafcb9db?w=1350&fit=max&fm=webp&q=82
+coverAlt: Black knit sneakers with red detailing in motion on pavement
 title: Yeezy 350 V2 Reps — What They Actually Look Like (2026)
 date: 2026-07-07
 tag: Explainers
 read: 5 min read
-excerpt: No stock photos, no hype — a straight look at what a real 1:1 Yeezy 350 V2 rep actually looks and feels like today, colorway by colorway.
-description: What Yeezy 350 V2 reps actually look like in 2026 — Primeknit texture, boost color, stripe print and fit, shown on real pairs, not stock photos.
+excerpt: A close look at the knit, soles and stripes on four 350 V2 colorways.
+description: What Yeezy 350 V2 reps actually look like in 2026 — Primeknit texture, boost color, stripe print and fit, with a guide to checking your own pair.
 products: [zebra-yz-boost-350-v2, beluga-2-0-yz-boost-350-v2, black-red-yz-boost-350-v2, bone-yz-boost-350-v2]
 ---
 
-Search "Yeezy 350 reps" and you'll mostly get stock photos and vague promises. Here's the actual answer: what a good 1:1 350 V2 rep looks like today, pair by pair, so you know what you're actually paying for before you buy.
-
-![the Zebra 350 V2](https://cdn.shopify.com/s/files/1/0557/4570/8145/products/REP-VERSION-Zebra-Yeezy-Boost-350-V2-Running-Shoes.webp?v=1738037384)
+Use these reference photos to learn what to check. For the exact knit, stripe and sole on the pair you’ll receive, ask for quality-control photos before dispatch.
 
 ## The short answer
 
@@ -20,19 +20,16 @@ A current top-tier 350 V2 rep gets three things right: the Primeknit weave reads
 
 The [Zebra](/product/zebra-yz-boost-350-v2/) is the most-copied colorway for a reason — the red stripe against the black-and-white knit makes any print inconsistency obvious immediately. On a strong pair, the stripe has a faint transparency to it rather than sitting on top of the knit like a sticker.
 
-![the Beluga 2.0 350 V2](https://cdn.shopify.com/s/files/1/0557/4570/8145/products/REP-VERSION-Beluga-2_0-Yeezy-Boost-350-V2-Running-Shoes.webp?v=1697960494)
-
 ## Beluga 2.0
 
 The [Beluga 2.0](/product/beluga-2-0-yz-boost-350-v2/) is where the Primeknit weave itself gets scrutinized — the gray-on-gray colorway has nowhere to hide a flat, lifeless knit. This is the pair to look at if you want to judge weave quality specifically, separate from color or print.
-
-![the Black Red 350 V2](https://cdn.shopify.com/s/files/1/0557/4570/8145/products/REP-VERSION-Black-Red-Yeezy-Boost-350-V2-Running-Shoes.webp?v=1697960628)
 
 ## Black Red
 
 An all-dark colorway like [Black Red](/product/black-red-yz-boost-350-v2/) shows up boost quality more than any other pair — there's no busy knit pattern to distract, so a yellowing or dull sole is the first thing anyone notices.
 
-![the Bone 350 V2](https://cdn.shopify.com/s/files/1/0557/4570/8145/products/REP-VERSION-Bone-Yeezy-Boost-350-V2-Running-Shoes.webp?v=1697960810)
+
+![A black and red pair of 350s seen from above](https://images.unsplash.com/photo-1537354773069-a2103a295ad9?w=1350&fit=max&fm=webp&q=82)
 
 ## Bone
 
@@ -41,6 +38,9 @@ Lighter colorways like [Bone](/product/bone-yz-boost-350-v2/) show stitching den
 ## What "1:1" actually means here
 
 We say it on every page: these are replicas, not retail pairs. "1:1" is shorthand for the tier of production, not a claim that they're the real thing — it means the factory is working from the same pattern files and materials sourcing as the highest grade reps on the market, not a budget knockoff. Our [rep terms glossary](/blog/sneaker-rep-terms-glossary/) breaks down what 1:1, OG, UA, PK and QC actually mean if you're new to this.
+
+
+![Detail of the lining and insole inside a knit sneaker](https://images.unsplash.com/photo-1574272635740-aa2e5c42edf1?w=1350&fit=max&fm=webp&q=82)
 
 ## Sizing before you buy
 

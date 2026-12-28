@@ -1,4 +1,6 @@
 ---
+cover: https://images.unsplash.com/photo-1566138702430-e9de69726fe3?w=1350&fit=max&fm=webp&q=82
+coverAlt: Pale knit 350s worn with dark track pants on a wooden bench
 title: Yeezy 350 V2 Sizing — Do They Fit True to Size?
 date: 2026-06-28
 tag: Sizing
@@ -11,14 +13,10 @@ products: [zebra-yz-boost-350-v2, cream-yz-boost-350-v2]
 The 350 V2 is the silhouette everyone asks about, and the question is always the same: **what size do I get?** Good news — it's one of the most predictable Yeezys to size. Here's the no-guesswork version.
 
 
-![the Zebra 350 V2](https://cdn.shopify.com/s/files/1/0557/4570/8145/products/REP-VERSION-Zebra-Yeezy-Boost-350-V2-Running-Shoes.webp?v=1738037384)
-
 ## Do 350 V2s run true to size?
 
 For most people, **yes — true to size (TTS)**. The Primeknit upper hugs the foot and gives a little once it breaks in, so your normal sneaker size is the right starting point. The fit is snug-but-sock-friendly, not roomy.
 
-
-![the Cream 350 V2](https://cdn.shopify.com/s/files/1/0557/4570/8145/products/REP-VERSION-Cream-Yeezy-Boost-350-V2-Running-Shoes.webp?v=1697959127)
 
 ## The simple rule
 
@@ -26,6 +24,9 @@ For most people, **yes — true to size (TTS)**. The Primeknit upper hugs the fo
 - **Half sizes** (e.g. US 10.5): the 350 V2 comes in half sizes, so just take your half size. If it's ever sold out, size **up** to the next whole — not down.
 - **Wide feet:** go **up a half size**. The knit is forgiving but the midfoot is narrow; the extra half gives the [350 V2](/collection/350-v2/) room without sloppiness.
 - **Between two pairs and unsure:** the [Cream/Triple White](/product/cream-yz-boost-350-v2/) and [Zebra](/product/zebra-yz-boost-350-v2/) both fit dead-on TTS and are the safest first pairs.
+
+
+![Overhead view of the tapered knit toe box on grey 350s](/assets/journal/toebox.webp)
 
 ## Do Yeezy 350 V2s run small?
 
@@ -38,6 +39,8 @@ The 350 V2 is **narrow through the middle** before it breaks in. Narrow and medi
 ## Socks and break-in
 
 The boost sole is comfortable from day one, but the knit collar can feel tight pulling them on at first — that's normal and eases within a week. A normal sock is fine; no need to size around thick socks.
+
+![Detail of the lining and insole inside a knit sneaker](https://images.unsplash.com/photo-1574272635740-aa2e5c42edf1?w=1350&fit=max&fm=webp&q=82)
 
 > TL;DR: 350 V2 = **true to size** for most. Wide feet → up a half. Half sizes exist, so take yours; if sold out, round **up**.
 

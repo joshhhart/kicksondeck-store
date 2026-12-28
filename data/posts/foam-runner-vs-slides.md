@@ -1,4 +1,6 @@
 ---
+cover: /assets/journal/summer.webp
+coverAlt: Sand Foam Runners and bone Slides on a sunlit pool deck
 title: Yeezy Foam Runner vs Slides — Which Summer Slip-On Wins?
 description: Yeezy Foam Runner vs Slides — sizing, comfort, grip and styling compared. Honest advice on which slip-on to cop for summer, errands and the pool.
 date: 2026-06-30
@@ -12,8 +14,6 @@ Summer is slip-on season, and the Yeezy Foam Runner vs Slides debate is the one 
 The real question isn't which looks louder — it's how far you plan to walk, how much foot security you want, and whether "outfit" this weekend means clean socks or actual jeans.
 
 
-![the Mist Foam Runner](https://cdn.shopify.com/s/files/1/0557/4570/8145/products/REP-VERSION-Mist-Yeezy-Foam-RNNR-Running-Shoes.webp?v=1697957669)
-
 ## Comfort and feel underfoot
 
 The Foam Runner is the do-everything option. One-piece EVA foam, a contoured footbed, ventilation holes, and enough structure that your foot sits *in* the shoe instead of *on* it. You can walk a mall, do a grocery run, or stand around a cookout without your arch filing a complaint. It's cushioned, light, and surprisingly capable for something that looks like it hatched.
@@ -23,11 +23,11 @@ Slides are pure minimum-effort comfort. A soft foam footbed, a single wide strap
 Short version: the [Foam Runner](/collection/foam-rnnr/) is built to actually go places. [Slides](/collection/slides/) are built to barely leave the house — and be extremely happy about it.
 
 
-![the Bone Slide](https://cdn.shopify.com/s/files/1/0557/4570/8145/products/REP-VERSION-Bone-Yeezy-Slide-Shoes.webp?v=1697957931)
-
 ## Grip, structure, and where you'll wear them
 
 This is where the Foam Runner pulls ahead for real-world summer use. It has genuine tread, a closed toe, and enough side structure to handle uneven ground, wet pavement, and the walk from the car to wherever. It's a legitimate errand-and-travel shoe that happens to be a slip-on — the [Mist Foam Runner](/product/mist-yz-foam-rnnr/) is a clean neutral that reads more "outfit" than "beach."
+
+![Mineral blue Foam Runners showing the molded vents against coastal rock](/assets/journal/foamsolo.webp)
 
 Slides are a flat footbed and a strap. Grip is fine on dry ground and sketchy on wet tile, and the open design means dust, sand, and the occasional stubbed toe are part of the deal. That's not a knock — it's the whole point. A slide is a recovery shoe, a poolside shoe, a "I refuse to try today" shoe. The [Bone](/product/bone-yz-slide/) and [Core](/product/core-yz-slide/) slides are the two that go with everything, which is most of why people own three pairs.
 
@@ -44,6 +44,8 @@ When in doubt on either, size down before you size up. A snug slip-on is comfort
 ## Styling for summer
 
 The Foam Runner is the more versatile of the two. It works with relaxed pants, cropped cargos, wide sweat shorts, and technical layers — casual first, but it can carry a real fit. Neutral colorways do the most work; a sand or grey pair reads intentional next to almost anything.
+
+![Black Slides styled with a white tee, olive cargo shorts and crew socks](/assets/journal/fitstyle.webp)
 
 Slides are casual, full stop, and that's their strength. Sweat shorts, loose linen, swim trunks, gym fits, and the classic socks-and-slides move that stopped being ironic years ago. They're not trying to elevate an outfit — they're the reward for not having one.
 

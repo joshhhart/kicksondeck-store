@@ -1,4 +1,6 @@
 ---
+cover: /assets/journal/foamcolor.webp
+coverAlt: Black, navy and marbled clay Foam Runners on sunlit stone steps
 title: Every Yeezy Foam Runner Colorway, Explained (2026 Guide)
 date: 2026-07-04
 tag: Guides
@@ -14,11 +16,11 @@ The Foam Runner is the easiest shoe in the Yeezy lineup to throw on and the hard
 
 The Foam Runner is molded from a foam that's part algae-based EVA — that's why the colors read soft and slightly matte instead of plasticky, and why the neutrals look like natural stone rather than painted rubber. Keep that in mind as you scroll: the muted tones are the point of the shoe, not a compromise.
 
-![the all-black Onyx Yeezy Foam RNNR, the most-worn Foam Runner colorway](https://cdn.shopify.com/s/files/1/0557/4570/8145/products/REP-VERSION-Onyx-Yeezy-Foam-RNNR-Running-Shoes.webp?v=1697957735)
-
 ## The neutrals that go with everything
 
 These are the pairs people reach for without thinking. If you own one Foam Runner, it's almost certainly on this list.
+
+![Charcoal Foam Runners worn with cream socks and cuffed jeans](/assets/journal/foamfit.webp)
 
 - **[Onyx](/product/onyx-yz-foam-rnnr/)** — all-black, no contrast. The most-worn Foam Runner ever made and the safest first pair. Disappears under black shorts, joggers, or wide-leg denim.
 - **[Sand](/product/sand-yz-foam-rnnr/)** — the original warm tan from the 2020 debut. The one everyone pictures when they hear "Foam Runner." Pairs with beige, olive, washed denim — basically the whole summer palette.
@@ -28,11 +30,11 @@ These are the pairs people reach for without thinking. If you own one Foam Runne
 
 The neutrals get worn the most, but the bold pairs are the ones that photograph. Summer is the only season these fully make sense, so if you're buying one, buy it now.
 
+![Mineral blue Foam Runners showing the molded vents against coastal rock](/assets/journal/foamsolo.webp)
+
 - **[Mineral Blue](/product/mineral-blue-yz-foam-rnnr/)** — bright, chalky blue. The definitive summer Foam Runner and the one that pops hardest against tan legs and white shorts.
 - **[Vermilion](/product/vermilion-yz-foam-rnnr/)** — red-orange, unapologetic. A one-color statement that does all the work in an otherwise plain fit.
 - **Sulfur and Ochre** — the yellow corner. Sulfur is a neon-leaning yellow-green; Ochre is the muted mustard for people who want warmth without the highlighter energy.
-
-![the bright chalky-blue Mineral Blue Yeezy Foam RNNR](https://cdn.shopify.com/s/files/1/0557/4570/8145/products/REP-VERSION-Mineral-Blue-Yeezy-Foam-RNNR-Running-Shoes.webp?v=1697957766)
 
 ## The marbled MX run
 
@@ -41,13 +43,9 @@ The **MX** pairs are the collector's corner — each one is a swirled, marbled m
 - **[MX Cream Clay](/product/mx-cream-clay-yz-foam-rnnr/)** — cream and clay marbled together, the most versatile of the MX run and an easy neutral-plus.
 - **MXT Moon Gray, MX Carbon** — greyscale marbling, from soft moon-grey to a near-black carbon. The stealth way to wear the swirl.
 
-![the marbled cream-and-clay swirl of the MX Cream Clay Yeezy Foam RNNR](https://cdn.shopify.com/s/files/1/0557/4570/8145/products/REP-VERSION-MX-Cream-Clay-Yeezy-Foam-RNNR-Running-Shoes.webp?v=1697957822)
-
 ## Stone Sage — the sleeper
 
 Worth calling out on its own: **[Stone Sage](/product/stone-sage-yz-foam-rnnr/)** is a soft muted green that behaves like a neutral but reads more interesting than one. It's the pair that gets the "what are those?" without being loud about it — probably the best value pick if you want one Foam Runner that isn't obvious.
-
-![the soft muted-green Stone Sage Yeezy Foam RNNR](https://cdn.shopify.com/s/files/1/0557/4570/8145/products/REP-VERSION-Stone-Sage-Yeezy-Foam-RNNR-Running-Shoes.webp?v=1697957879)
 
 ## So which one should you get?
 

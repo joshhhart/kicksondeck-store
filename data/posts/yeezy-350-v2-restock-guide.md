@@ -1,4 +1,6 @@
 ---
+cover: https://images.unsplash.com/photo-1761952199686-e5d0f76e4f5e?w=1350&fit=max&fm=webp&q=82
+coverAlt: Rows of stacked shoeboxes in a stockroom
 title: Yeezy 350 V2 & Foam Runner Restocks — How Drops Actually Work
 date: 2026-07-06
 tag: Explainers
@@ -11,15 +13,19 @@ products: [zebra-yz-boost-350-v2, onyx-yz-foam-rnnr]
 Every week someone messages asking if a sold-out colorway is "ever coming back." Short answer: usually, yes — but not on a fixed schedule, and not by accident. Here's how restocks actually get decided.
 
 
-![the Zebra 350 V2](https://cdn.shopify.com/s/files/1/0557/4570/8145/products/REP-VERSION-Zebra-Yeezy-Boost-350-V2-Running-Shoes.webp?v=1738037384)
-
 ## Why sneakers sell out in the first place
 
 We run small, honest batches instead of sitting on a warehouse of every size in every colorway. Popular sizes (US 9–11) and popular colorways (Zebra, Onyx, Bred) move first. That's not a scarcity trick — it's just real demand against a real, finite production run.
 
+
+![A sneaker shop wall with individual shoes displayed on shelves](https://images.unsplash.com/photo-1633464130613-0a9154299ac2?w=1350&fit=max&fm=webp&q=82)
+
 ## How we decide what restocks next
 
 This is the part most stores don't tell you: we don't guess. The [vote widget](/#vote) on the homepage and blog is a running poll of real candidates — specific colorways across the 350 V2, Foam RNNR, Slides and 700 lines. Whatever's climbing gets prioritized for the next production batch. It's the closest thing to a direct line between "what people actually want" and "what we go make."
+
+
+![A zebra knit 350 and a charcoal Foam Runner side by side on concrete steps](/assets/journal/versus.webp)
 
 ## The fastest way to actually get one
 
