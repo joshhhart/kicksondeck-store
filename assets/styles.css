@@ -772,9 +772,11 @@ details.pdp-acc { margin: 0; }
  .reading .quick-answer { padding-left:16px }
  .feature .product-grid { grid-template-columns:repeat(2,minmax(0,1fr)) }
 }
-/* Keep the catalog photography on the right of each social cover. */
-.stories .post-thumb,.feature .post-thumb { aspect-ratio:1.2; background:radial-gradient(ellipse at center,#282923,#101111 70%); position:relative }
-:is(.stories,.feature) .post-thumb img { position:absolute; height:114%; width:auto; max-width:none; top:-3%; right:5%; mask-image:linear-gradient(to right,transparent 50%,black 54%,black 94%,transparent 100%),linear-gradient(black 78%,transparent 87%); mask-composite:intersect }
+/* Editorial photography keeps the full scene and its natural lighting. */
+.stories .post-thumb,.feature .post-thumb { aspect-ratio:3/2; background:var(--surface) }
+.reading figure { margin:32px 0 40px }
+.reading figure img.post-img { display:block; width:100%; height:auto; max-height:none; aspect-ratio:auto; border-radius:6px; margin:0; background:var(--surface) }
+.reading figure figcaption { padding:12px 0; border-bottom:1px solid var(--line-2); font-size:.9rem; line-height:1.45; color:var(--ink-dim) }
 .story-card h2,.feature h1 { text-transform:none; font-stretch:110%; line-height:1.1 }
 .stories:not(.filtered) .story-card:first-child { grid-template-columns:1fr 1fr }
 @media(max-width:960px) {

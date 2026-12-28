@@ -1,4 +1,6 @@
 ---
+cover: /assets/journal/inspection.webp
+coverAlt: Close view of the knit and ribbed sole seam being inspected by hand
 title: Rep vs Real Yeezy 350 V2 — What Actually Differs
 date: 2026-06-22
 tag: Explainers
@@ -11,14 +13,12 @@ products: [beluga-2-0-yz-boost-350-v2, zebra-yz-boost-350-v2, bone-yz-boost-350-
 Let's be straight: we sell replicas, and we say so on every page. So instead of pretending there's no difference, here's the honest version of where rep and retail 350 V2s actually diverge — and what a good 1:1 gets right.
 
 
-![the Zebra 350 V2](https://cdn.shopify.com/s/files/1/0557/4570/8145/products/REP-VERSION-Zebra-Yeezy-Boost-350-V2-Running-Shoes.webp?v=1738037384)
-
 ## The Primeknit upper
 
 This is where quality shows first. Retail uses a specific Primeknit weave with a slightly stiff, structured hand-feel. A weak rep feels flat and "sock-like"; a strong 1:1 nails the ribbed texture and the way the pattern shifts color across the foot. On the better pairs — like the [Beluga 2.0](/product/beluga-2-0-yz-boost-350-v2/) — the weave is the giveaway that it's a tier-one production.
 
+![A bright green knit sneaker held up in profile](https://images.unsplash.com/photo-1581292551310-d820f76a2f95?w=1350&fit=max&fm=webp&q=82)
 
-![the Beluga 2.0 350 V2](https://cdn.shopify.com/s/files/1/0557/4570/8145/products/REP-VERSION-Beluga-2_0-Yeezy-Boost-350-V2-Running-Shoes.webp?v=1697960494)
 
 ## The boost sole
 
@@ -31,6 +31,9 @@ On a [Zebra](/product/zebra-yz-boost-350-v2/), the red side stripe and mirrored 
 ## Fit
 
 350 V2s run about **half a size small** whether rep or retail — that's a property of the last, not the factory. (More on that in our [Foam Runner sizing guide](/blog/yeezy-foam-runner-sizing/), which covers the whole Yeezy fit story.)
+
+
+![Pale knit 350s worn with dark track pants on a wooden bench](https://images.unsplash.com/photo-1566138702430-e9de69726fe3?w=1350&fit=max&fm=webp&q=82)
 
 ## How to judge a pair before you buy
 

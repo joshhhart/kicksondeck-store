@@ -352,7 +352,7 @@ function head(opts) {
 ${extraMeta}<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 ${SELF_FONTS ? "" : `<link rel="preconnect" href="https://fonts.googleapis.com">\n<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n`}<link rel="preconnect" href="https://cdn.shopify.com" crossorigin>
 ${preloadImg ? `<link rel="preload" as="image" href="${preloadImg}" fetchpriority="high">\n` : ""}${fontTags()}
-<link rel="stylesheet" href="/assets/styles.min.css?v=banner3${opts.canonical?.includes("/blog/") ? "-journal" : ""}">
+<link rel="stylesheet" href="/assets/styles.min.css?v=banner3${opts.canonical?.includes("/blog/") ? "-journal-photos2" : ""}">
 ${extraCss}${analyticsTags(opts)}
 <script>window.KOD_CONFIG=${JSON.stringify({ checkout: CFG.checkout, brand: CFG.brand, analytics: { ga4Id: AN.ga4Id || "", dataEndpoint: AN.dataEndpoint || "" } })};document.documentElement.classList.remove('no-js');</script>
 ${ld ? `<script type="application/ld+json">${JSON.stringify(ld)}</script>\n` : ""}</head>`;
@@ -890,7 +890,8 @@ function mdToHtml(md) {
     if (/^---\s*$/.test(line)) { flush(); out.push("<hr>"); i++; continue; }
     if (/^[-*]\s+/.test(line)) { flush(); const it = []; while (i < lines.length && /^[-*]\s+/.test(lines[i])) { it.push(`<li>${mdInline(lines[i].replace(/^[-*]\s+/, ""))}</li>`); i++; } out.push(`<ul>${it.join("")}</ul>`); continue; }
     if (/^\d+\.\s+/.test(line)) { flush(); const it = []; while (i < lines.length && /^\d+\.\s+/.test(lines[i])) { it.push(`<li>${mdInline(lines[i].replace(/^\d+\.\s+/, ""))}</li>`); i++; } out.push(`<ol>${it.join("")}</ol>`); continue; }
-    if (/^!\[[^\]]*\]\([^)]+\)\s*$/.test(line)) { flush(); out.push(`<figure>${mdInline(line)}</figure>`); i++; continue; }
+    if (/^!\[[^\]]*\]\([^)]+\)\s*$/.test(line)) { flush(); const description = line.slice(2, line.indexOf("]("));
+      out.push(`<figure>${mdInline(line)}<figcaption>${esc(description)}${line.includes("](/assets/journal/") ? " · AI illustration" : ""}</figcaption></figure>`); i++; continue; }
     // GFM pipe tables — size charts and policy timelines read far better as a
     // table than as prose, and Google parses them for structured answers.
     if (/^\s*\|.*\|\s*$/.test(line) && /^\s*\|[\s:|-]+\|\s*$/.test(lines[i + 1] || "")) {
@@ -1077,7 +1078,7 @@ ${lines.map((l, i) => `  <text x="62" y="${titleY + i * (fsz + 12)}" font-size="
 const topic = p => ({ Guide: "Guides", Lists: "Guides", Explainers: "Guides" }[p.meta.tag] || p.meta.tag || "Culture");
 function postCard(p, index) {
   return `<a class="story-card" data-topic="${esc(topic(p))}" href="/blog/${p.slug}/">
-    <div class="post-thumb"><img src="${postImg(p)}" alt="" width="1200" height="750" ${index ? 'loading="lazy"' : 'fetchpriority="high"'}></div>
+    <div class="post-thumb"><img src="${esc(postImg(p))}" alt="${esc(p.meta.coverAlt || "")}" width="1350" height="900" ${index ? 'loading="lazy"' : 'fetchpriority="high"'}></div>
     <div class="story-copy">
       <div class="story-meta">${esc(topic(p))} <span>${fmtDate(p.meta.date)}</span></div>
       <h2>${esc(p.meta.title || p.slug)}</h2>
@@ -1143,10 +1144,10 @@ function blogPostPage(p) {
     <header>
       <div class="story-meta">${esc(topic(p))} <span>${esc(p.meta.read || Math.max(1, Math.ceil(words/220)) + " min read")}</span></div>
       <h1>${esc(p.meta.title || p.slug)}</h1>
-      <p class="post-byline">Kicks on Deck · ${fmtDate(p.meta.date)}${updated !== p.meta.date ? ` · Updated ${fmtDate(updated)}` : ""}</p>
+      <p class="post-byline">${postImg(p).startsWith("/assets/journal/") ? "AI cover illustration · " : ""}Kicks on Deck · ${fmtDate(p.meta.date)}${updated !== p.meta.date ? ` · Updated ${fmtDate(updated)}` : ""}</p>
       ${related.length ? `<a class="story-link" href="#pairs">Shop the pairs ↓</a>` : ""}
     </header>
-    <div class="post-thumb"><img src="${postImg(p)}" alt="" width="1200" height="750" fetchpriority="high" decoding="async"></div>
+    <div class="post-thumb"><img src="${esc(postImg(p))}" alt="${esc(p.meta.coverAlt || "")}" width="1350" height="900" fetchpriority="high" decoding="async"></div>
   </div>
   <div class="reading">
     ${answer ? `<div class="quick-answer"><span class="qa-label">${esc(!p.meta.answer && p.faq?.[0]?.q || "Quick answer")}</span><p>${esc(answer)}</p></div>` : ""}
@@ -1163,7 +1164,7 @@ ${captureBand()}
   { name: p.meta.title || p.slug, url: `${ORIGIN}/blog/${p.slug}/` },
 ]))}</script>
 ${faqLd ? `<script type="application/ld+json">${JSON.stringify(faqLd)}</script>\n` : ""}`;
-  const extraMeta = `<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="750">\n<meta property="article:published_time" content="${p.meta.date}">\n<meta property="article:modified_time" content="${updated}">\n<meta property="article:section" content="${esc(p.meta.tag || "Journal")}">\n`;
+  const extraMeta = `<meta property="article:published_time" content="${p.meta.date}">\n<meta property="article:modified_time" content="${updated}">\n<meta property="article:section" content="${esc(p.meta.tag || "Journal")}">\n`;
   return layout({ headOpts: { title: brandedTitle(p.meta.seoTitle || p.meta.title), desc: trimDesc(p.meta.description || p.excerpt), canonical: `${ORIGIN}/blog/${p.slug}/`, ogImg: postImg(p), ogType: "article", extraMeta }, active: "/blog/", body });
 }
 
@@ -1448,7 +1449,7 @@ ${posts.map((p) => `- [${plain(p.meta.title)}](${ORIGIN}/blog/${p.slug}/): ${pla
   const productText = collections.map((c) => `### ${c.title}\n` + products.filter((p) => p.collection === c.slug).map((p) => { const vs = variantList(p); return `- ${plain(p.name)} — ${plain(colorway(p))} — ${priceLabel(p)} — ${vs.length > 1 ? `${vs.length} sizes (${plain(vs[0].size)} to ${plain(vs[vs.length - 1].size)})` : "one size"} — ${p.inStock ? "in stock" : "out of stock"} — ${ORIGIN}/product/${p.slug}/`; }).join("\n")).join("\n\n");
   write("llms-full.txt", `${llms}\n\n---\n\n## FAQ\n${faqText}\n\n## Collection FAQs\n${colFaqText}\n\n${policyText}\n\n## Complete product list (${products.length})\n${productText}\n`);
 
-  const rss = posts.slice(0, 30).map((p) => `  <item>\n    <title>${esc(plain(p.meta.title))}</title>\n    <link>${ORIGIN}/blog/${p.slug}/</link>\n    <guid isPermaLink="true">${ORIGIN}/blog/${p.slug}/</guid>\n    <pubDate>${new Date((p.meta.date || TODAY) + "T12:00:00Z").toUTCString()}</pubDate>\n    ${p.meta.tag ? `<category>${esc(p.meta.tag)}</category>\n    ` : ""}<description>${esc(plain(p.meta.description || p.excerpt))}</description>\n    <enclosure url="${/^\//.test(postImg(p)) ? ORIGIN + postImg(p) : postImg(p)}" type="image/webp" length="0"/>\n  </item>`).join("\n");
+  const rss = posts.slice(0, 30).map((p) => `  <item>\n    <title>${esc(plain(p.meta.title))}</title>\n    <link>${ORIGIN}/blog/${p.slug}/</link>\n    <guid isPermaLink="true">${ORIGIN}/blog/${p.slug}/</guid>\n    <pubDate>${new Date((p.meta.date || TODAY) + "T12:00:00Z").toUTCString()}</pubDate>\n    ${p.meta.tag ? `<category>${esc(p.meta.tag)}</category>\n    ` : ""}<description>${esc(plain(p.meta.description || p.excerpt))}</description>\n    <enclosure url="${esc(/^\//.test(postImg(p)) ? ORIGIN + postImg(p) : postImg(p))}" type="image/webp" length="0"/>\n  </item>`).join("\n");
   write("blog/feed.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n<channel>\n  <title>Kicks on Deck — Journal</title>\n  <link>${ORIGIN}/blog/</link>\n  <atom:link href="${ORIGIN}/blog/feed.xml" rel="self" type="application/rss+xml"/>\n  <description>Sizing guides, rep-vs-real breakdowns, styling and care for Yeezy-silhouette sneakers.</description>\n  <language>en-us</language>\n  <lastBuildDate>${new Date().toUTCString()}</lastBuildDate>\n${rss}\n</channel>\n</rss>\n`);
 }
 write("CNAME", DOMAIN + "\n");

@@ -1,4 +1,6 @@
 ---
+cover: https://images.unsplash.com/photo-1513531926349-466f15ec8cc7?w=1350&fit=max&fm=webp&q=82
+coverAlt: Patterned knit sneakers worn over dark water
 title: The Best Yeezy 350 V2 Colorways to Buy in 2026
 date: 2026-06-15
 tag: Lists
@@ -11,18 +13,19 @@ products: [cream-yz-boost-350-v2, zebra-yz-boost-350-v2, bone-yz-boost-350-v2, s
 There are too many 350 V2 colorways and most "best of" lists just rank them by hype. This one ranks by **what you'll actually wear in two years.**
 
 
-![the Cream 350 V2](https://cdn.shopify.com/s/files/1/0557/4570/8145/products/REP-VERSION-Cream-Yeezy-Boost-350-V2-Running-Shoes.webp?v=1697959127)
-
 ## 1. Cream / Triple White — the do-everything pair
 
 The [Cream 350 V2](/product/cream-yz-boost-350-v2/) goes with literally any fit. No stripe, no statement, just a clean silhouette. The scuffs and patina only make it look better. If you buy one, buy this.
 
+![Cream knit sneakers resting on an oak bench in indirect window light](/assets/journal/cream.webp)
 
-![the Zebra 350 V2](https://cdn.shopify.com/s/files/1/0557/4570/8145/products/REP-VERSION-Zebra-Yeezy-Boost-350-V2-Running-Shoes.webp?v=1738037384)
 
 ## 2. Zebra — the icon tax is worth it
 
 Yes, the [Zebra](/product/zebra-yz-boost-350-v2/) is the "basic" hype pick. It's also the most recognizable sneaker of the decade for a reason — the contrast is perfect and it photographs better than anything else on the list.
+
+
+![Zebra, grey and cream knit sneakers laid out with color swatches](/assets/journal/knitcolor.webp)
 
 ## 3. Bone — the slept-on neutral
 

@@ -1,4 +1,6 @@
 ---
+cover: /assets/journal/fitstyle.webp
+coverAlt: Black Slides styled with a white tee, olive cargo shorts and crew socks
 title: How to Style Yeezy Slides — 6 Fits That Actually Work
 date: 2026-06-18
 tag: Styling
@@ -11,14 +13,12 @@ products: [onyx-yz-slide, bone-yz-slide]
 Yeezy Slides went from "house shoe" to a genuine off-duty staple. The trick is treating them like a sneaker, not an afterthought. Six fits that work:
 
 
-![the Onyx Slide](https://cdn.shopify.com/s/files/1/0557/4570/8145/products/REP-VERSION-Onyx-Yeezy-Slide-Shoes.webp?v=1697957713)
-
 ## 1. The monochrome lounge set
 
 Matching sweat set + a tonal slide (like the blacked-out [Onyx Slide](/product/onyx-yz-slide/)). Effortless, airport-friendly, photographs clean.
 
+![Cream and sand Slides beside a linen shirt and woven bag](/assets/journal/earth.webp)
 
-![the Bone Slide](https://cdn.shopify.com/s/files/1/0557/4570/8145/products/REP-VERSION-Bone-Yeezy-Slide-Shoes.webp?v=1697957931)
 
 ## 2. Slides + straight denim
 
@@ -35,6 +35,9 @@ Long tee, relaxed shorts underneath, slides. The proportions do the work.
 ## 5. Socks-and-slides (done right)
 
 It works if the sock is **ribbed and tonal** and the slide is a neutral. Loud sock + loud slide = costume.
+
+
+![Side view of a socked foot in a brown Slide showing heel and toe clearance](/assets/journal/slidefit.webp)
 
 ## 6. Gym to grocery run
 

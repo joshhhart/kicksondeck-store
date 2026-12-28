@@ -1,4 +1,6 @@
 ---
+cover: /assets/journal/knitclean.webp
+coverAlt: Soft brush cleaning an unlaced cream knit sneaker beside a bowl of suds
 title: How to Clean Yeezy 350 V2s Without Wrecking the Boost
 date: 2026-06-28
 tag: Care
@@ -11,8 +13,6 @@ products: [cream-yz-boost-350-v2, shoe-brush-with-automatic-liquid-dispenser]
 The Primeknit upper attracts dirt and the boost sole yellows — that's the tax on wearing the cleanest silhouette in the game. Good news: cleaning a 350 V2 is easy if you're gentle and skip the stuff that does damage. Here's the no-drama method.
 
 
-![the Cream 350 V2](https://cdn.shopify.com/s/files/1/0557/4570/8145/products/REP-VERSION-Cream-Yeezy-Boost-350-V2-Running-Shoes.webp?v=1697959127)
-
 ## What you actually need
 
 - Lukewarm water
@@ -20,8 +20,8 @@ The Primeknit upper attracts dirt and the boost sole yellows — that's the tax 
 - A drop of mild soap or sneaker cleaner — **not** bleach, **not** the dishwasher
 - A microfiber towel
 
+![A soft brush and shoe care tools laid out beside white sneakers](https://images.unsplash.com/photo-1636262899511-dc5865c774dc?w=1350&fit=max&fm=webp&q=82)
 
-![a shoe cleaning brush](https://cdn.shopify.com/s/files/1/0557/4570/8145/products/Shoe-Brush-with-Automatic-Liquid-Dispenser-Shoe-Accessories.jpg?v=1697957629)
 
 ## The method
 
@@ -40,6 +40,8 @@ Boost yellows from **UV and heat**, not just dirt. A clean pair left on a sunny 
 ## Keep white pairs white
 
 Rotate your pairs so no single one bakes in the sun, store them out of direct light, and hit them with a quick dry-brush after every few wears. The [Cream/Triple White](/product/cream-yz-boost-350-v2/) and other light 350s stay crisp for years with five minutes of upkeep.
+
+![Cream knit sneakers resting on an oak bench in indirect window light](/assets/journal/cream.webp)
 
 Browse the [350 V2 lineup](/collection/350-v2/), grab a [care kit](/collection/accessories/), and if you're still deciding which pair to baby first, the [60-second quiz](/quiz/) will match you.
 

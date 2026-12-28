@@ -1,4 +1,6 @@
 ---
+cover: /assets/journal/range.webp
+coverAlt: A knit 350, a sculpted Foam Runner and a cream Slide displayed on oak
 title: Every Yeezy Colorway, Across Every Silhouette (2026 Guide)
 date: 2026-07-12
 tag: Guides
@@ -10,23 +12,26 @@ products: [zebra-yz-boost-350-v2, beluga-2-0-yz-boost-350-v2, onyx-yz-foam-rnnr,
 
 "Yeezy colorways" means three different conversations depending on which silhouette you're picturing. If you came here just searching for **the** colorway list, here's the map — then dig into whichever silhouette is actually yours.
 
-![the Zebra 350 V2](https://cdn.shopify.com/s/files/1/0557/4570/8145/products/REP-VERSION-Zebra-Yeezy-Boost-350-V2-Running-Shoes.webp?v=1738037384)
-
 ## 350 V2 — the deepest colorway lineup
 
 This is the silhouette most people mean when they say "Yeezy colorways" — decades of drops compressed into one knit runner, from icon patterns like **Zebra** and **Beluga 2.0** down to quiet monochrome runs most people have never seen in person. If you're chasing a specific pattern or trying to figure out which one actually suits your rotation, the [full 350 V2 colorway breakdown](/blog/yeezy-350-v2-colorways-guide/) sorts them into icons, sleepers, and reflective vs. non-reflective. Shop the lineup in the [350 V2 collection](/collection/350-v2/).
 
-![the Mineral Blue Foam Runner](https://cdn.shopify.com/s/files/1/0557/4570/8145/products/REP-VERSION-Mineral-Blue-Yeezy-Foam-RNNR-Running-Shoes.webp?v=1697957766)
+
+![Zebra, grey and cream knit sneakers laid out with color swatches](/assets/journal/knitcolor.webp)
 
 ## Foam Runner — fewer colorways, bigger swings
 
 The Foam Runner's molded EVA shell means every colorway reads as a **statement**, not a pattern — there's no knit texture to soften it. The lineup splits cleanly into neutrals that disappear into a fit (Onyx, Sand) and marbled or two-tone runs that don't (Mineral Blue, MX Cream Clay). The [Foam Runner colorway guide](/blog/yeezy-foam-runner-colorways-guide/) breaks down which is which, and the [sizing guide](/blog/yeezy-foam-runner-sizing/) covers fit before you pick a color. Shop the [Foam RNNR collection](/collection/foam-rnnr/).
 
-![the Enflame Orange Slide](https://cdn.shopify.com/s/files/1/0557/4570/8145/products/REP-VERSION-Enflame-Orange-Yeezy-Slide-Shoes.webp?v=1697958051)
+
+![Black, navy and marbled clay Foam Runners on sunlit stone steps](/assets/journal/foamcolor.webp)
 
 ## Slides — the simplest lineup to shop
 
 Slides have the smallest colorway range of the three, which actually makes them the easiest to decide on fast: a few tonal earth pairs, a couple of everyday neutrals, and one or two color-forward pairs like Enflame Orange for people who want the silhouette to do some talking. Full rundown in the [Slides colorway guide](/blog/yeezy-slides-colorways-guide/), sizing notes in the [Slides sizing guide](/blog/yeezy-slides-sizing/). Shop the [Slides collection](/collection/slides/).
+
+
+![Ivory, ochre, orange and black Slides arranged on concrete](/assets/journal/slidecolor.webp)
 
 ## Which Yeezy has the most colorways?
 
