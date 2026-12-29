@@ -1,0 +1,7 @@
+name = "kod-admin"
+main = "worker.js"
+compatibility_date = "2024-11-01"
+
+# Read-only admin API behind kicksondeck.store/admin. Setup: README.md.
+# Nothing private belongs in this file (the repo is public). Set as secrets:
+#   GOOGLE_CLIENT_ID, ADMIN_EMAILS, STRIPE_READ_KEY
